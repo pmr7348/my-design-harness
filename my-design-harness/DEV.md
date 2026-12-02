@@ -8,7 +8,7 @@
 테스트할 프로젝트 폴더에서 플러그인 루트 경로를 넘겨 실행한다.
 
 ```bash
-claude --plugin-dir "C:/Users/user/Downloads/하네스구축 실험/my-design-harness"
+claude --plugin-dir "<하네스 경로>/my-design-harness"
 ```
 
 - settings 에 아무것도 기록하지 않는다. 그 세션에서만 로드된다.
@@ -27,8 +27,8 @@ claude --plugin-dir "C:/Users/user/Downloads/하네스구축 실험/my-design-ha
 ## 점검
 
 ```bash
-claude plugin validate "C:/Users/user/Downloads/하네스구축 실험/my-design-harness"
-claude --plugin-dir "C:/Users/user/Downloads/하네스구축 실험/my-design-harness" plugin list
+claude plugin validate "<하네스 경로>/my-design-harness"
+claude --plugin-dir "<하네스 경로>/my-design-harness" plugin list
 ```
 
 - validate: manifest 와 모든 SKILL.md frontmatter 검사, `✔ Validation passed` 면 통과

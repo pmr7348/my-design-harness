@@ -14,7 +14,7 @@
 - 별도 채팅방에서 쓴 PRD 완성본을 준비한다 (`template/PRD.md` 형식)
 - 레퍼런스 출처를 정한다: 직접 캡처면 경쟁 앱 화면 이미지를 모아 둔다
 - 그 폴더에서 플러그인을 연결해 연다:
-  `claude --plugin-dir "C:/Users/user/Downloads/하네스구축 실험/my-design-harness"`
+  `claude --plugin-dir "<하네스 경로>/my-design-harness"`
 - **반드시 이렇게 연 세션에서만 돌린다.** 플러그인 없이 연 세션에서 명령을 치면 하네스가 일반 에이전트로 대신 돌리지 않고 멈춰 이 명령으로 다시 켜라고 안내한다. 에이전트 보고 첫 줄 `실행 방식: 플러그인 에이전트` 로 확인한다
 
 ## 1. 초기화
@@ -32,7 +32,7 @@
 - 이 포트를 다른 프로그램이 쓰고 있으면 vite 가 다른 번호로 옮기지 않고 오류로 멈춘다 (strictPort). 그 프로그램을 끄거나 `devPort` 를 바꾸고 `scaffold --migrate-port` 를 다시 돌린다
 - 캡처는 그 포트의 서버가 **이 프로젝트인지** `index.html` 의 `<meta name="harness-project">` 로 확인한다. 다른 프로젝트 서버면 "다른 프로젝트 서버가 이 포트를 쓰고 있음" 으로 FAIL — 그 서버를 끄고 다시. 서버가 없으면 캡처가 직접 띄우고 끝나면 끈다
 - **이 변경 전에 만든 프로젝트**(예: yielda)는 한 번 실행한다. `design/config.json` · `index.html` · `vite.config.*` 만 고친다:
-  `node "C:/Users/user/Downloads/하네스구축 실험/my-design-harness/scripts/scaffold.mjs" --migrate-port`
+  `node "<하네스 경로>/my-design-harness/scripts/scaffold.mjs" --migrate-port`
   이미 `design/04-build/routes.json` 이 있으면 `baseUrl` 의 포트를 새 `devPort` 로 바꾼다 (캡처가 다르면 FAIL 로 알려 준다)
 
 ## 2. 탐색

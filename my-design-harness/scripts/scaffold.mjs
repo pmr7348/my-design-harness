@@ -153,6 +153,14 @@ export default defineConfig({
 dist
 *.local
 .DS_Store
+
+# 비밀값 — 토큰 · 키는 .env 에만 두고 깃에 올리지 않는다 (.env.example 만 공유)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.claude/settings.local.json
 `,
 
   "src/main.tsx": () => `import { StrictMode } from "react";

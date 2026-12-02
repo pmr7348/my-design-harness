@@ -2,5 +2,15 @@
 *.zip
 node_modules/
 **/.cache/
-.env*
+
+# 비밀값 — 절대 올리지 않는다
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*secret*
+*credential*
 .claude/settings.local.json
+.mcp.json
