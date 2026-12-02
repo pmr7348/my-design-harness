@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "screens": {
+    "gym-list": {
+      "rulesApplied": ["A", "B", "C", "D"],
+      "section": { "between": { "value": "--seed-dimension-x12", "source": "ui-detail:C" } },
+      "alignment": { "left": { "value": "--seed-dimension-x4", "source": "ui-detail:D" }, "exceptions": [] },
+      "components": {
+        "GymCard": {
+          "kind": "custom",
+          "hierarchy": {
+            "1": { "slot": "name", "value": "--seed-color-fg-neutral", "source": "ui-detail:A" }
+          },
+          "spacing": {
+            "name-to-slots": { "value": "--seed-dimension-x2", "source": "ui-detail:B" }
+          }
+        },
+        "AppBar": { "kind": "seed", "internal": { "source": "ds-spec" } }
+      },
+      "uncataloged": []
+    },
+    "gym-detail": {
+      "rulesApplied": ["A", "C", "D", "F"],
+      "section": { "between": { "value": "--seed-dimension-x12", "source": "ui-detail:C" } },
+      "alignment": { "left": { "value": "--seed-dimension-x4", "source": "ui-detail:D" }, "exceptions": [] },
+      "components": {
+        "ActionButton": { "kind": "seed", "internal": { "source": "ds-spec" } }
+      },
+      "uncataloged": []
+    }
+  }
+}

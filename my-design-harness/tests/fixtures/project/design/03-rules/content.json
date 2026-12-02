@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "screens": {
+    "gym-list": {
+      "default": { "title": "오늘 빈 체육관", "gym-card.cta": "시간 보기" },
+      "loading": { "title": "빈 체육관을 찾고 있어요" },
+      "empty": { "title": "오늘은 빈 체육관이 없어요", "change-date": "다른 날짜 보기" },
+      "error": { "description": "목록을 불러오지 못했어요. 잠시 뒤 다시 시도해 주세요", "retry": "다시 시도" }
+    },
+    "gym-detail": {
+      "default": { "title": "체육관 상세", "book": "예약하기" },
+      "loading": { "title": "빈 시간을 불러오고 있어요..." },
+      "error": { "description": "빈 시간을 불러오지 못했어요", "retry": "다시 시도" }
+    }
+  },
+  "common": {
+    "toast.booked": "예약했어요",
+    "terms": "예약 뒤 취소는 체육관 정책을 따릅니다."
+  },
+  "notes": {
+    "gym-list.error.description": "writing:원칙9 · 회복 방법 안내."
+  }
+}

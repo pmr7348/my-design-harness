@@ -1,0 +1,38 @@
+{
+  "round": 1,
+  "reviewedAt": "2026-09-27",
+  "captureHash": "{테스트가 캡처 해시로 채움}",
+  "currentHash": "{테스트가 캡처 해시로 채움}",
+  "viewports": { "mobile": { "width": 390, "height": 844 } },
+  "reviewed": ["gym-list.default", "gym-list.loading", "gym-list.empty", "gym-list.error", "gym-detail.default", "gym-detail.loading", "gym-detail.error"],
+  "scores": {
+    "hierarchy": { "score": 5, "evidence": [{ "at": "gym-detail.default", "where": "하단 고정 버튼", "observation": "예약하기가 가장 굵고 유일한 채움 버튼" }] },
+    "readability": { "score": 4, "evidence": [{ "at": "gym-list.default", "where": "카드 제목", "observation": "대비 충분 · 한 줄" }] },
+    "density": { "score": 4, "evidence": [{ "at": "gym-list.default", "where": "카드 목록", "observation": "카드 간 여백 일정" }] },
+    "consistency": { "score": 5, "evidence": [{ "at": "gym-list.error", "where": "다시 시도 버튼", "observation": "두 화면 오류 상태가 같은 ActionButton" }] },
+    "usability": { "score": 4, "evidence": [{ "at": "gym-list.empty", "where": "본문 가운데", "observation": "다른 날짜 보기로 다음 행동 제시" }] },
+    "writing": { "score": 4, "evidence": [{ "at": "gym-detail.loading", "where": "본문", "observation": "content.json 문구 그대로" }] }
+  },
+  "findings": [
+    {
+      "id": "rv-01", "at": "gym-list.error", "where": "본문 가운데 안내 아래", "dimension": "usability",
+      "severity": "Major", "tags": ["usability:회복", "writing:원칙9"],
+      "observation": "다시 시도 버튼이 안내와 붙어 있음", "suggestion": "간격 토큰 적용",
+      "owner": "prototype-builder", "status": "resolved"
+    },
+    {
+      "id": "rv-02", "at": "gym-list.default", "where": "카드 오른쪽 위", "dimension": "density",
+      "severity": "Minor", "tags": ["llm-inferred"],
+      "observation": "거리 표기가 조금 작음", "suggestion": "caption 스타일 검토",
+      "owner": "rules-builder", "status": "open"
+    },
+    {
+      "id": "rv-03", "at": "gym-detail.default", "where": "시간 칩", "dimension": "consistency",
+      "severity": "Minor", "tags": ["ref:toss", "law:근접"],
+      "observation": "칩 간격이 레퍼런스보다 넓음", "suggestion": "between-chips 토큰",
+      "owner": "prototype-builder", "status": "open"
+    }
+  ],
+  "verdict": "PASS",
+  "notes": ""
+}

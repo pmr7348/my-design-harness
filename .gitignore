@@ -1,0 +1,6 @@
+# 중복 압축본 · 의존성 캐시
+*.zip
+node_modules/
+**/.cache/
+.env*
+.claude/settings.local.json

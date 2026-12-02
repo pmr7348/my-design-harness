@@ -1,0 +1,12 @@
+{
+  "baseUrl": "http://localhost:5301",
+  "routes": [
+    { "screen": "gym-list", "state": "default", "url": "/gym-list?state=default", "scenario": "gym-list.default" },
+    { "screen": "gym-list", "state": "loading", "url": "/gym-list?state=loading", "scenario": "gym-list.loading" },
+    { "screen": "gym-list", "state": "empty", "url": "/gym-list?state=empty", "scenario": "gym-list.empty" },
+    { "screen": "gym-list", "state": "error", "url": "/gym-list?state=error", "scenario": "gym-list.error" },
+    { "screen": "gym-detail", "state": "default", "url": "/gym-detail/g1?state=default", "scenario": "gym-detail.default" },
+    { "screen": "gym-detail", "state": "loading", "url": "/gym-detail/g1?state=loading", "scenario": "gym-detail.loading" },
+    { "screen": "gym-detail", "state": "error", "url": "/gym-detail/g1?state=error", "scenario": "gym-detail.error" }
+  ]
+}

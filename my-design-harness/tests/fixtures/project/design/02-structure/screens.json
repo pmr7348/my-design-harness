@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "prdScope": ["체육관 목록", "체육관 상세"],
+  "screens": [
+    {
+      "id": "gym-list",
+      "name": "체육관 목록",
+      "prdRef": "체육관 목록",
+      "purpose": "오늘 빈 시간이 있는 체육관을 찾아 하나를 고른다",
+      "pyramidTarget": 3,
+      "states": [
+        {
+          "id": "default",
+          "required": true,
+          "primaryAction": { "policy": "collection", "actions": ["open-gym"], "reason": "" }
+        },
+        {
+          "id": "loading",
+          "required": true,
+          "primaryAction": { "policy": "none", "actions": [], "reason": "불러오는 동안 누를 행동이 없음" }
+        },
+        {
+          "id": "empty",
+          "required": true,
+          "primaryAction": { "policy": "single", "actions": ["change-date"], "reason": "" }
+        },
+        {
+          "id": "error",
+          "required": true,
+          "primaryAction": { "policy": "single", "actions": ["retry"], "reason": "" }
+        }
+      ],
+      "referenceMatch": ["ux-01"]
+    },
+    {
+      "id": "gym-detail",
+      "name": "체육관 상세",
+      "prdRef": "체육관 상세",
+      "purpose": "시간을 골라 예약한다",
+      "pyramidTarget": 4,
+      "states": [
+        {
+          "id": "default",
+          "required": true,
+          "primaryAction": { "policy": "single", "actions": ["book"], "reason": "" }
+        },
+        {
+          "id": "loading",
+          "required": true,
+          "primaryAction": { "policy": "none", "actions": [], "reason": "불러오는 동안 누를 행동이 없음" }
+        },
+        {
+          "id": "empty",
+          "required": false,
+          "reason": "목록에서 빈 시간이 있는 체육관만 들어오므로 빈 상태가 생기지 않음"
+        },
+        {
+          "id": "error",
+          "required": true,
+          "primaryAction": { "policy": "single", "actions": ["retry"], "reason": "" }
+        }
+      ],
+      "referenceMatch": ["vis-01", "cmp-01"]
+    }
+  ]
+}

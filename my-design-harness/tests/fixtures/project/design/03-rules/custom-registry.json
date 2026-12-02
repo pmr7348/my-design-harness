@@ -1,0 +1,11 @@
+{
+  "components": [
+    {
+      "name": "GymCard",
+      "reason": "빈 시간 칩과 거리를 한 카드에 담는 SEED 컴포넌트가 없음",
+      "spec": { "structure": "이름 · 거리 · 빈 시간 칩 목록", "props": { "gym": "Gym" }, "states": ["default", "pressed"] },
+      "tokens": ["--seed-radius-r3", "--seed-color-fg-neutral"],
+      "usedIn": ["gym-list.default"]
+    }
+  ]
+}

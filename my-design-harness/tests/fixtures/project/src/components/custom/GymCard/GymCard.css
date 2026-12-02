@@ -1,0 +1,10 @@
+.gym-card {
+  padding: var(--seed-dimension-x4);
+  border-radius: var(--seed-radius-r3);
+  border: 1px solid var(--seed-color-fg-neutral);
+  width: 100%;
+  margin: 0;
+}
+@media (min-width: 600px) {
+  .gym-card { width: 50%; }
+}

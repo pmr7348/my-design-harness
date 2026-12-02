@@ -1,0 +1,31 @@
+{
+  "seedVersion": "2.4.1",
+  "screens": {
+    "gym-list": {
+      "default": [
+        { "element": "title", "kind": "seed", "component": "AppBar", "tokens": ["--seed-color-fg-neutral"] },
+        { "element": "gym-card", "kind": "custom", "component": "GymCard", "tokens": ["var(--seed-radius-r3)"] }
+      ],
+      "loading": [{ "element": "skeleton", "kind": "seed", "component": "Skeleton" }],
+      "empty": [
+        { "element": "title", "kind": "seed", "component": "AppBar" },
+        { "element": "change-date", "kind": "seed", "component": "ActionButton", "props": { "variant": "neutralWeak" } }
+      ],
+      "error": [
+        { "element": "description", "kind": "seed", "component": "Callout" },
+        { "element": "retry", "kind": "seed", "component": "ActionButton", "tokens": ["--seed-dimension-x4"] }
+      ]
+    },
+    "gym-detail": {
+      "default": [
+        { "element": "title", "kind": "seed", "component": "AppBar" },
+        { "element": "book", "kind": "seed", "component": "ActionButton", "props": { "variant": "brandSolid" }, "tokens": ["--seed-color-bg-brand-solid"] }
+      ],
+      "loading": [{ "element": "skeleton", "kind": "seed", "component": "Skeleton" }],
+      "error": [
+        { "element": "description", "kind": "seed", "component": "Callout" },
+        { "element": "retry", "kind": "seed", "component": "ActionButton" }
+      ]
+    }
+  }
+}

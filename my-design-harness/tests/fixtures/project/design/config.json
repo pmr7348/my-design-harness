@@ -1,0 +1,1 @@
+{ "projectId": "fixture-project", "devPort": 5301, "viewports": { "mobile": { "width": 390, "height": 844 }, "desktop": { "width": 1440, "height": 900 } }, "referenceSource": "capture" }

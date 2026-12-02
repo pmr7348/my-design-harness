@@ -1,0 +1,13 @@
+{
+  "name": "my-design-harness",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "PRD부터 SEED 기반 코드 프로토타입·UX 검수까지 이어주는 개인 UI/UX 디자인 하네스 — 게이트 스크립트",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
